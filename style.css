@@ -57,7 +57,7 @@ body {
     gap: 20px;
 }
 
-#botaoreq {
+#botao-req {
     background-color: #2563eb;
     color: white;
     border: none;
@@ -105,15 +105,15 @@ th, td {
     font-weight: bold;
 }
 
-#totalnum {
+#total-num {
     color: black;
 }
 
-#solicitadanum {
+#solicitada-num {
     color: rgb(202, 130, 21);
 }
 
-#atendidanum {
+#atendida-num {
     color: #006d05;
 }
 

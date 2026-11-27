@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>MaterialFlow</title>
 
 </head>
@@ -25,7 +26,7 @@
             <p>Gerencie e acompanhe as solicitações de materiais da empresa</p>
             </div>
 
-            <button id="botaoreq">Nova requisição</button>
+            <button id="botao-req">Nova requisição</button>
         </div>
 
         <section id="resumo">
@@ -34,17 +35,17 @@
             <div class="recipiente-caixas">
                 <div class="caixas">
                     <h3>Total de pedidos</h3>
-                    <p id="totalnum" class="numero">0</p>
+                    <p id="total-num" class="numero">0</p>
                 </div>
 
                 <div class="caixas">
                     <h3>Solicitadas</h3>
-                    <p id="solicitadanum" class="numero">0</p>
+                    <p id="solicitada-num" class="numero">0</p>
                 </div>
 
                 <div class="caixas">
                     <h3>Atendidas</h3>
-                    <p id="atendidanum" class="numero">0</p>
+                    <p id="atendida-num" class="numero">0</p>
                 </div>
             </div>  
         </section>
@@ -52,7 +53,7 @@
 
             <div class="titulo-requisicoes">
                 <h2>Últimas requisições</h2>
-                <a href="requisicoes.html">Ver todas</a>
+                <a href="#">Ver todas</a>
             </div>
             
             <table>
@@ -63,13 +64,8 @@
                         <th >Status</th>
                     </tr>
                 </thead>
-
                 <tbody>
-                    <tr>
-                        <td>Teclado mecânico</td>
-                        <td>R$ 180,00</td>
-                        <td class="status">Solicitada</td>
-                    </tr>
+
                 </tbody>
             </table>
         </section>
